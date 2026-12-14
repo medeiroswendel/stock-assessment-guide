@@ -94,7 +94,10 @@ recent_years <- 5
 # Los datos de ejemplo se cargan desde un archivo CSV local.
 # Para usar sus propios datos, reemplace la ruta a continuación por
 # la ruta a su archivo, por ejemplo: data_source <- "mis_datos.csv"
-data_source <- "TAM_Freq.csv"
+data_source <- paste0(
+  "https://raw.githubusercontent.com/medeiroswendel/",
+  "stock-assessment-guide/main/LBI/TAM_Freq.csv"
+)
 
 length_freq <- read.csv(
   data_source,
