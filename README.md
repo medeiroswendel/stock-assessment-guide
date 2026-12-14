@@ -35,17 +35,17 @@ stock-assessment-guide/
 ├── README                       # Instruções gerais
 ├── 01_install_packages.R        # Instalação dos pacotes necessários
 │
-└── LBSPR/
-    └── TAM_Freq.csv             # Dados simulados de frequência de comprimento
-                                 # do tambaqui (Colossoma macropomum), 2016–2021
-    └── 02_LBSPR_tutorial_PT.R   # Tutorial LBSPR em português
-    └── 02_LBSPR_tutorial_ES.R   # Tutorial LBSPR en español
+├── LBSPR/
+│   ├── TAM_Freq.csv             # Dados simulados de frequência de comprimento
+│   │                            # do tambaqui (Colossoma macropomum), 2016–2021
+│   ├── 02_LBSPR_tutorial_PT.R  # Tutorial LBSPR em português
+│   └── 02_LBSPR_tutorial_ES.R  # Tutorial LBSPR em espanhol
 │
 └── LBI/
-    └── TAM_Freq.csv             # Dados simulados de frequência de comprimento
-                                 # do tambaqui (Colossoma macropomum), 2016–2021
-    └── 03_LBI_tutorial_PT.R     # Tutorial LBSPR em português
-    └── 03_LBI_tutorial_ES.R     # Tutorial LBI en español
+    ├── TAM_Freq.csv             # Dados simulados de frequência de comprimento
+    │                            # do tambaqui (Colossoma macropomum), 2016–2021
+    ├── 03_LBI_tutorial_PT.R    # Tutorial LBI em português
+    └── 03_LBI_tutorial_ES.R    # Tutorial LBI em espanhol
 ```
 
 ---
@@ -166,20 +166,20 @@ Ambos métodos requieren únicamente datos de frecuencia de tallas y parámetros
 ```
 stock-assessment-guide/
 │
-├── README                       # Instruciones generais 
+├── README                       # Instrucciones generales
 ├── 01_install_packages.R        # Instalación de los paquetes necesarios
 │
-└── LBSPR/
-    └── TAM_Freq.csv             # Datos simulados de frecuencia de tallas
-                                 # del Cachama (Colossoma macropomum), 2016–2021
-    └── 02_LBSPR_tutorial_PT.R   # Tutorial LBSPR en portugués
-    └── 02_LBSPR_tutorial_ES.R   # Tutorial LBSPR en español
+├── LBSPR/
+│   ├── TAM_Freq.csv             # Datos simulados de frecuencia de tallas
+│   │                            # del tambaquí (Colossoma macropomum), 2016–2021
+│   ├── 02_LBSPR_tutorial_PT.R  # Tutorial LBSPR en portugués
+│   └── 02_LBSPR_tutorial_ES.R  # Tutorial LBSPR en español
 │
 └── LBI/
-    └── TAM_Freq.csv             # Datos simulados de frecuencia de tallas
-                                 # del Cachama (Colossoma macropomum), 2016–2021
-    └── 03_LBI_tutorial_PT.R     # Tutorial LBI en portugués
-    └── 03_LBI_tutorial_ES.R     # Tutorial LBI en español
+    ├── TAM_Freq.csv             # Datos simulados de frecuencia de tallas
+    │                            # del tambaquí (Colossoma macropomum), 2016–2021
+    ├── 03_LBI_tutorial_PT.R    # Tutorial LBI en portugués
+    └── 03_LBI_tutorial_ES.R    # Tutorial LBI en español
 
 ```
 
