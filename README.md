@@ -97,11 +97,19 @@ CT = comprimento total.
 
 ## Referências principais
 
-- Araújo-Lima, C. & Goulding, M. (1998). *So Fruitful a Fish: Ecology, Conservation, and Aquaculture of the Amazon's Tambaqui.* Columbia University Press.
-- Campos, C.P. et al. (2015). Growth and mortality of tambaqui. *Fisheries Research.*
-- Isaac, V.J. & Ruffino, M.L. (1996). Population dynamics of tambaqui in the lower Amazon. *Naga, The ICLARM Quarterly.*
-- Hordyk, A. et al. (2015). A novel length-based empirical estimation method (LBSPR) for assessing the spawning potential ratio. *Fish and Fisheries.*
-- ICES (2022). ICES fisheries overviews. Length-based indicators methodology.
+- Araujo-Lima, C., Goulding, 1997. So fruitful a fish: ecology, conservation, and aquaculture
+of the Amazon’s tambaqui.
+- Campos, C.P. et al. (2015). Population dynamics and stock assessment of Colossoma macropomum caught in
+the Manacapuru Lake system (Amazon Basin, Brazil). Fisheries Management and Ecology
+22, 400–406. https://doi.org/10.1111/fme.12139
+- Isaac, V. J., Ruffino, M. l., 1996. Population dynamics of tambaqui, Colossoma macropomum
+Cuvier, in the Lower Amazon, Brazil. Fisheries Management and Ecology 3, 315–333.
+https://doi.org/10.1046/j.1365-2400.1996.d01-154.x
+- Hordyk, A. et al. (2015).  A novel length-based empirical estimation method of spawning potential 
+ratio (SPR), and tests of its performance, for small-scale, data-poor fisheries. 
+ICES Journal of Marine Science, 72(1), 217-231.
+- Froese, R. (2004). Keep it simple: three indicators to deal with overfishing. Fish and Fisheries.
+5(1), 86-91.
 
 ---
 
@@ -133,7 +141,7 @@ Funções auxiliares: [wmedeirosleal/data_limited_course](https://github.com/wme
 
 Este repositorio contiene los scripts de R, datos y funciones auxiliares utilizados en el curso práctico de evaluación de stocks con datos limitados (*data-limited stock assessment*). Los métodos presentados siguen el marco de puntos de referencia MSY del ICES para stocks de las categorías 3 y 4 — aquellos para los cuales no existen series temporales de biomasa o de captura por unidad de esfuerzo suficientes para aplicar modelos analíticos convencionales.
 
-El ejemplo utilizado a lo largo del curso es el **tambaquí** (*Colossoma macropomum*), la mayor especie de escamas del orden Characiformes en la Amazonía y una de las principales especies objetivo de las pesquerías artesanales y comerciales de la región.
+El ejemplo utilizado a lo largo del curso es el **cachama** (*Colossoma macropomum*), la mayor especie de escamas del orden Characiformes en la Amazonía y una de las principales especies objetivo de las pesquerías artesanales y comerciales de la región.
 
 ---
 
@@ -161,7 +169,7 @@ stock-assessment-guide/
 │
 └── LBI/
     └── TAM_Freq.csv             # Datos simulados de frecuencia de tallas
-                                 # del tambaquí (Colossoma macropomum), 2016–2021
+                                 # del Cachama (Colossoma macropomum), 2016–2021
 ```
 
 ---
@@ -199,7 +207,7 @@ Cada sección está numerada y comentada. Se recomienda ejecutar línea a línea
 
 ## Datos de ejemplo
 
-El archivo `LBI/TAM_Freq.csv` contiene datos simulados de frecuencia de tallas para el tambaquí, cubriendo el período 2016–2021. Los datos fueron generados a partir de los parámetros de historia de vida reportados en la literatura para la cuenca Amazónica y representan un escenario de presión de pesca creciente seguida de una leve recuperación.
+El archivo `LBI/TAM_Freq.csv` contiene datos simulados de frecuencia de tallas para el Cachama, cubriendo el período 2016–2021. Los datos fueron generados a partir de los parámetros de historia de vida reportados en la literatura para la cuenca Amazónica y representan un escenario de presión de pesca creciente seguida de una leve recuperación.
 
 **Parámetros biológicos utilizados**
 
@@ -218,11 +226,19 @@ LT = longitud total.
 
 ## Referencias principales
 
-- Araújo-Lima, C. & Goulding, M. (1998). *So Fruitful a Fish: Ecology, Conservation, and Aquaculture of the Amazon's Tambaqui.* Columbia University Press.
-- Campos, C.P. et al. (2015). Growth and mortality of tambaqui. *Fisheries Research.*
-- Isaac, V.J. & Ruffino, M.L. (1996). Population dynamics of tambaqui in the lower Amazon. *Naga, The ICLARM Quarterly.*
-- Hordyk, A. et al. (2015). A novel length-based empirical estimation method (LBSPR) for assessing the spawning potential ratio. *Fish and Fisheries.*
-- ICES (2022). ICES fisheries overviews. Length-based indicators methodology.
+- Araujo-Lima, C., Goulding, 1997. So fruitful a fish: ecology, conservation, and aquaculture
+of the Amazon’s tambaqui.
+- Campos, C.P. et al. (2015). Population dynamics and stock assessment of Colossoma macropomum caught in
+the Manacapuru Lake system (Amazon Basin, Brazil). Fisheries Management and Ecology
+22, 400–406. https://doi.org/10.1111/fme.12139
+- Isaac, V. J., Ruffino, M. l., 1996. Population dynamics of tambaqui, Colossoma macropomum
+Cuvier, in the Lower Amazon, Brazil. Fisheries Management and Ecology 3, 315–333.
+https://doi.org/10.1046/j.1365-2400.1996.d01-154.x
+- Hordyk, A. et al. (2015).  A novel length-based empirical estimation method of spawning potential 
+ratio (SPR), and tests of its performance, for small-scale, data-poor fisheries. 
+ICES Journal of Marine Science, 72(1), 217-231.
+- Froese, R. (2004). Keep it simple: three indicators to deal with overfishing. Fish and Fisheries.
+5(1), 86-91.
 
 ---
 
